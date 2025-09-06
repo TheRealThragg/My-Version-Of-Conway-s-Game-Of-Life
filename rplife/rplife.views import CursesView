@@ -1,0 +1,4 @@
+from rplife.views import CursesView
+from rplife.patterns import get_pattern
+
+CursesView(get_pattern('['Glider Gun', 'Pulsar', 'Bunnies', 'Beacon', 'Toad', 'Blinker', 'Glider', 'Penta Decathlon']'), gen=100).show()
